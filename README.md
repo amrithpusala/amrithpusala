@@ -7,10 +7,6 @@
 
 **[PokerLens](https://pokerlens-psi.vercel.app)** — Free poker equity calculator that replaces $250+ tools. Monte Carlo engine + a PyTorch neural net trained on 200K simulations for 0.08ms inference (6,000x speedup). Action advisor, range grid, hand history parser, Google/GitHub auth. · React, FastAPI, PyTorch, Supabase
 
-**[Pratigya](https://github.com/amrithpusala)** — REST API backend for a 400+ participant tournament platform with role-based access control and geolocation-based match scheduling · MERN, JWT, Mongoose
-
-**[Purdue Personal Trainer](https://github.com/amrithpusala)** — AI fitness coach with Gemini-powered plan generation and Firestore caching · Flutter, Firebase, Riverpod
-
 ---
 ### Tech Stack
 
