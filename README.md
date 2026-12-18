@@ -1,13 +1,7 @@
 # Hey, I'm Amrith
 **CS @ Purdue** · Full-stack, ML systems, backend engineering
 ---
-### What I'm Building
 
-**[CodeSentry](https://github.com/amrithpusala/CodeSentry)** — CodeSentry is an AI GitHub review bot that uses a fast PyTorch classifier to send only high-risk code to Claude, cutting costs by 40–60% while maintaining 73% bug recall. It uses cross-file context to catch deeper issues and posts inline PR comments with fix suggestions in seconds via a GitHub App. · FastAPI, PyTorch, Claude API
-
-**[PokerLens](https://pokerlens-psi.vercel.app)** — Free poker equity calculator that replaces $250+ tools. Monte Carlo engine + a PyTorch neural net trained on 200K simulations for 0.08ms inference (6,000x speedup). Action advisor, range grid, hand history parser, Google/GitHub auth. · React, FastAPI, PyTorch, Supabase
-
----
 ### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
