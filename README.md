@@ -1,6 +1,9 @@
-# Hey, I'm Amrith
-**CS @ Purdue** · Full-stack, ML systems, backend engineering
----
+## Hey, I'm Amrith
+
+CS @ Purdue (Machine Intelligence) · ML systems, backend, and research
+
+### Working on:
+- **Researcher, Purdue Digital Twin Lab**: counterfactual world models for autonomous driving. 3D Gaussian Splatting on real nuScenes scenes, evaluated in CARLA.
 
 ### Tech Stack
 
@@ -26,5 +29,4 @@
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amrithpusala)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:amrith.pusala@outlook.com)
+[Portfolio](https://amrithpusala.dev) · [LinkedIn](...) · [Email](...)
