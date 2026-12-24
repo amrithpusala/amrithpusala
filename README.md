@@ -5,7 +5,7 @@ CS @ Purdue (Machine Intelligence) · ML systems, backend, and research
 **In progress:**
 - **[TickVault](https://github.com/amrithpusala/tickvault)**: C++23 recorder for live crypto order books. 33M checksums, 0 failures, sub-ms replay.
 - **[Counterflow](https://github.com/amrithpusala/counterflow)**: a transformer that simulates how the order book reacts to a trade.
-- **Purdue Digital Twin Lab**: counterfactual world models for self-driving (Gaussian Splatting, CARLA).
+- **[Purdue Digital Twin Lab](https://purduedigitaltwin.github.io/)**: counterfactual world models for self-driving (Gaussian Splatting, CARLA).
 
 **Stack**<br>
 ![Python](https://img.shields.io/badge/Python-2F87B5?style=flat-square&logo=python&logoColor=white)
