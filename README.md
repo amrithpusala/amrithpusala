@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3A8FC0,50:7FBFDD,100:E0913F&section=header&text=Amrith%20Pusala&fontSize=36&fontColor=FFFFFF&fontAlignY=40" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:3A8FC0,50:7FBFDD,100:E0913F&text=Amrith%20Pusala&fontSize=36&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" />
 
 CS @ Purdue (Machine Intelligence) · ML systems, backend, and research
 
